@@ -16,6 +16,12 @@ def root(request: air.Request):
     return air.RedirectResponse(url="/home")
 
 
+@app.get("/consulting")
+def consulting_redirect(request: air.Request):
+    """Redirect /consulting to the consulting page"""
+    return air.RedirectResponse(url="/consulting-page")
+
+
 @app.page
 def home(request: air.Request):
     """Home page route"""
@@ -39,6 +45,14 @@ def contact(request: air.Request):
     """Contact page route"""
     return air.JinjaRenderer(directory="templates")(
         request, name="contact/contact_page.html", title="Contact Us - PremiumShop"
+    )
+
+
+@app.page
+def consulting_page(request: air.Request):
+    """Consulting page route"""
+    return air.JinjaRenderer(directory="templates")(
+        request, name="consulting/consulting.html", title="Consulting - Technology, Support, Growth"
     )
 
 

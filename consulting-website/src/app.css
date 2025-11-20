@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: hsl(200 40% 96%);
+  --foreground: hsl(200 20% 15%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(200 20% 15%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(200 20% 15%);
+  --primary: hsl(169 71% 45%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(200 40% 96%);
+  --secondary-foreground: hsl(200 20% 15%);
+  --muted: hsl(200 15% 60%);
+  --muted-foreground: hsl(200 10% 40%);
+  --accent: hsl(169 71% 45%);
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 84.2% 60.2%);
+  --destructive-foreground: hsl(0 0% 98%);
+  --border: hsl(200 30% 85%);
+  --input: hsl(200 30% 85%);
+  --ring: hsl(169 71% 45%);
+  --chart-1: hsl(169 71% 45%);
+  --chart-2: hsl(160 60% 45%);
+  --chart-3: hsl(30 80% 55%);
+  --chart-4: hsl(280 65% 60%);
+  --chart-5: hsl(340 75% 55%);
+  --radius: 0.6rem;
+}
+
+.dark {
+  --background: hsl(200 20% 10%);
+  --foreground: hsl(200 30% 95%);
+  --card: hsl(200 15% 15%);
+  --card-foreground: hsl(200 30% 95%);
+  --popover: hsl(200 15% 15%);
+  --popover-foreground: hsl(200 30% 95%);
+  --primary: hsl(169 71% 45%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(200 15% 25%);
+  --secondary-foreground: hsl(200 30% 95%);
+  --muted: hsl(200 10% 40%);
+  --muted-foreground: hsl(200 15% 60%);
+  --accent: hsl(169 71% 45%);
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 62.8% 30.6%);
+  --destructive-foreground: hsl(0 0% 98%);
+  --border: hsl(200 15% 25%);
+  --input: hsl(200 15% 25%);
+  --ring: hsl(169 71% 45%);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
