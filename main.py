@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import air
+import uvicorn
 
 app = air.Air()
 
@@ -17,7 +18,7 @@ def root(request: air.Request):
 
 @app.page
 def home(request: air.Request):
-    """home page route"""
+    """Home page route"""
     return air.JinjaRenderer(directory="templates")(
         request,
         name="landingpages/pricing/pricing.html",
@@ -42,6 +43,4 @@ def contact(request: air.Request):
 
 
 if __name__ == "__main__":
-    import uvicorn
-
     uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)

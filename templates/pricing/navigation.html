@@ -1,23 +1,45 @@
 <!-- Navigation -->
-<nav class="border-b border-slate-800/50 backdrop-blur-sm">
+<nav class="border-b border-border backdrop-blur-sm bg-background">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="flex h-16 items-center justify-between">
       <div class="flex items-center gap-2">
-        <div class="flex size-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-violet-600">
-          <svg class="size-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div class="flex size-10 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-accent">
+          <svg class="size-6 text-primary-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
           </svg>
         </div>
-        <span class="text-xl font-bold text-white">Auto-Stats</span>
+        <span class="text-xl font-bold text-foreground">Auto-Stats</span>
       </div>
       <div class="hidden items-center gap-8 md:flex">
-        <a href="#features" class="text-sm text-slate-300 hover:text-white transition-colors">Features</a>
-        <a href="#how-it-works" class="text-sm text-slate-300 hover:text-white transition-colors">How It Works</a>
-        <a href="#pricing" class="text-sm text-slate-300 hover:text-white transition-colors">Pricing</a>
-        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md transition-colors">Get Started</button>
+        <a href="#features" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Features</a>
+        <a href="#how-it-works" class="text-sm text-muted-foreground hover:text-foreground transition-colors">How It Works</a>
+        <a href="#pricing" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Pricing</a>
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors" aria-label="Toggle theme">
+          <!-- Sun icon for light mode -->
+          <svg id="sun-icon" class="size-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <!-- Moon icon for dark mode -->
+          <svg id="moon-icon" class="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+        <button class="bg-primary hover:bg-primary/90 text-primary-foreground px-4 py-2 rounded-md transition-colors">Get Started</button>
       </div>
-      <div class="md:hidden">
-        <button class="text-slate-300 hover:text-white">
+      <div class="md:hidden flex items-center gap-2">
+        <!-- Theme Toggle Button for mobile -->
+        <button id="mobile-theme-toggle" class="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors" aria-label="Toggle theme">
+          <!-- Sun icon for light mode -->
+          <svg id="mobile-sun-icon" class="size-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <!-- Moon icon for dark mode -->
+          <svg id="mobile-moon-icon" class="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+        <button class="text-muted-foreground hover:text-foreground">
           <svg class="size-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>

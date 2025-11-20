@@ -1,0 +1,13 @@
+{
+  "name": "statsautogen",
+  "version": "1.0.0",
+  "description": "A professional, modular e-commerce website built with the Air framework and Tailwind CSS.",
+  "scripts": {
+    "build": "npx tailwindcss -i ./static/css/input.css -o ./static/css/output.css",
+    "watch": "npx tailwindcss -i ./static/css/input.css -o ./static/css/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.18",
+    "tailwindcss-cli": "^0.1.2"
+  }
+}

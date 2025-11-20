@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}PremiumShop - Elevate Your Style{% endblock %}</title>
+    <title>{% block title %}Auto-Stats - AI-Driven HR & Accounting Reports{% endblock %}</title>
     
     <!-- Tailwind CSS -->
     <link href="/static/css/style.css" rel="stylesheet">
@@ -21,32 +21,57 @@
     {% block extra_head %}{% endblock %}
 </head>
 <body class="bg-background text-foreground font-sans antialiased transition-colors duration-300">
-    <!-- Dark mode toggle script -->
-    <script>
-        // Check for saved theme preference or respect OS preference
-        if (localStorage.getItem('theme') === 'dark' || 
-            (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-            document.documentElement.classList.add('dark');
-        } else {
-            document.documentElement.classList.remove('dark');
-        }
-        
-        // Function to toggle dark mode
-        function toggleDarkMode() {
-            if (document.documentElement.classList.contains('dark')) {
-                document.documentElement.classList.remove('dark');
-                localStorage.setItem('theme', 'light');
-            } else {
-                document.documentElement.classList.add('dark');
-                localStorage.setItem('theme', 'dark');
-            }
-        }
-    </script>
-    
     {% block content %}{% endblock %}
     
     <!-- HTMX for dynamic interactions -->
     <script src="https://unpkg.com/htmx.org@1.9.6"></script>
+    
+    <!-- Theme Toggle Script -->
+    <script>
+      // Function to set the theme
+      function setTheme(theme) {
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+        localStorage.setItem('theme', theme);
+        
+        // Update icon visibility
+        const isDark = theme === 'dark';
+        document.querySelectorAll('#sun-icon, #mobile-sun-icon').forEach(el => {
+          el.classList.toggle('hidden', !isDark);
+        });
+        document.querySelectorAll('#moon-icon, #mobile-moon-icon').forEach(el => {
+          el.classList.toggle('hidden', isDark);
+        });
+      }
+
+      // Function to toggle the theme
+      function toggleTheme() {
+        const isDark = document.documentElement.classList.contains('dark');
+        setTheme(isDark ? 'light' : 'dark');
+      }
+
+      // Initialize theme on page load - default to dark mode
+      document.addEventListener('DOMContentLoaded', function() {
+        // Check for saved theme preference
+        const savedTheme = localStorage.getItem('theme');
+        
+        // Set dark mode as default, but respect user preference if previously saved
+        if (savedTheme) {
+          setTheme(savedTheme);
+        } else {
+          // Default to dark mode
+          setTheme('dark');
+        }
+        
+        // Add event listeners to theme toggle buttons
+        document.querySelectorAll('#theme-toggle, #mobile-theme-toggle').forEach(button => {
+          button.addEventListener('click', toggleTheme);
+        });
+      });
+    </script>
     
     {% block extra_scripts %}{% endblock %}
 </body>
