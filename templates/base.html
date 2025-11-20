@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Auto-Stats - AI-Driven HR & Accounting Reports{% endblock %}</title>
+    <title>{% block title %}Technology, Support, Growth{% endblock %}</title>
     
     <!-- Tailwind CSS -->
         <link href="/static/css/output.css" rel="stylesheet">
@@ -19,6 +19,9 @@
     {% block extra_head %}{% endblock %}
 </head>
 <body class="bg-background text-foreground font-sans antialiased transition-colors duration-300">
+    <!-- Navigation -->
+    {% include 'consulting/navigation.html' %}
+    
     {% block content %}{% endblock %}
     
     <!-- HTMX for dynamic interactions -->

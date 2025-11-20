@@ -11,3 +11,6 @@ wheels/
 
 # Node.js dependencies
 node_modules/
+
+# Generated blog post
+creating-jinja2-templates-with-tailwindcss-for-Air-web-framework.md

@@ -10,6 +10,8 @@ app.mount("/static", air.StaticFiles(directory="static"), name="static")
 
 
 # Route handlers
+
+# Home page route - Serves the main landing page of the consulting website
 @app.get("/")
 @app.page
 def home(request: air.Request):
@@ -19,6 +21,7 @@ def home(request: air.Request):
     )
 
 
+# Consulting page route - Serves the main consulting services page with hero section
 @app.page
 def consulting(request: air.Request):
     """Main consulting page route"""
@@ -27,6 +30,7 @@ def consulting(request: air.Request):
     )
 
 
+# About Us page route - Serves the company information and team details
 @app.page
 def about_us(request: air.Request):
     """About Us page route"""
@@ -35,6 +39,7 @@ def about_us(request: air.Request):
     )
 
 
+# Reviews page route - Serves customer testimonials and ratings
 @app.page
 def reviews(request: air.Request):
     """Reviews page route"""
@@ -43,6 +48,7 @@ def reviews(request: air.Request):
     )
 
 
+# Blog page route - Serves the company blog with latest articles and news
 @app.page
 def blog(request: air.Request):
     """Blog page route"""
@@ -51,6 +57,7 @@ def blog(request: air.Request):
     )
 
 
+# Contacts page route - Serves the contact form and company contact information
 @app.page
 def contacts(request: air.Request):
     """Contacts page route"""
