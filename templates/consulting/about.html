@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}About Us - Consulting{% endblock %}
+
+
+
+{% block content %}
+<div class="min-h-screen bg-background">
+    {% include 'consulting/navigation.html' %}
+    <div class="container mx-auto px-6 py-12">
+        <h1 class="text-4xl font-bold text-foreground mb-8">About Us</h1>
+        <div class="prose max-w-none">
+            <p class="text-lg text-foreground mb-6">We are a team of experienced consultants dedicated to helping businesses grow and succeed in today's competitive market.</p>
+            <p class="text-foreground mb-6">Our mission is to provide innovative solutions tailored to each client's unique needs, ensuring sustainable growth and long-term success.</p>
+            <h2 class="text-2xl font-bold text-foreground mt-8 mb-4">Our Team</h2>
+            <p class="text-foreground mb-6">With over 20 years of combined experience, our team brings expertise from various industries including technology, finance, healthcare, and manufacturing.</p>
+            <h2 class="text-2xl font-bold text-foreground mt-8 mb-4">Our Approach</h2>
+            <p class="text-foreground mb-6">We believe in building strong partnerships with our clients, working collaboratively to identify challenges and develop effective strategies for growth.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    // Add any additional scripts specific to the consulting page here
+</script>
+{% endblock %}

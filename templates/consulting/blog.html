@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Blog - Consulting{% endblock %}
+
+
+
+{% block content %}
+<div class="min-h-screen bg-background">
+    {% include 'consulting/navigation.html' %}
+    <div class="container mx-auto px-6 py-12">
+        <h1 class="text-4xl font-bold text-foreground mb-8">Blog</h1>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-card rounded-lg p-6 shadow-md">
+                <img src="/static/consulting/team-1.jpg" alt="Blog post image" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h2 class="text-xl font-bold text-foreground mb-2">5 Strategies for Business Growth in 2023</h2>
+                <p class="text-muted-foreground mb-4">Discover the top strategies that successful businesses are implementing to drive growth in today's competitive landscape.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-muted-foreground">June 15, 2023</span>
+                    <a href="#" class="text-primary hover:underline">Read More</a>
+                </div>
+            </div>
+            <div class="bg-card rounded-lg p-6 shadow-md">
+                <img src="/static/consulting/team-2.jpg" alt="Blog post image" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h2 class="text-xl font-bold text-foreground mb-2">The Future of Digital Transformation</h2>
+                <p class="text-muted-foreground mb-4">How companies are leveraging technology to reshape their operations and stay ahead of the competition.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-muted-foreground">May 28, 2023</span>
+                    <a href="#" class="text-primary hover:underline">Read More</a>
+                </div>
+            </div>
+            <div class="bg-card rounded-lg p-6 shadow-md">
+                <img src="/static/consulting/team-3.jpg" alt="Blog post image" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h2 class="text-xl font-bold text-foreground mb-2">Building Sustainable Business Models</h2>
+                <p class="text-muted-foreground mb-4">Learn how to create business models that are both profitable and environmentally responsible.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-muted-foreground">April 10, 2023</span>
+                    <a href="#" class="text-primary hover:underline">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    // Add any additional scripts specific to the consulting page here
+</script>
+{% endblock %}
